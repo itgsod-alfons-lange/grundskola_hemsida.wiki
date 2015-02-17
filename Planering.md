@@ -18,8 +18,8 @@ En elev kommer hem efter skolan och har ett minne av att det var något som hen 
 En elev kommer från skolan och berättar om de hemuppgifter hen har fått. Föräldrarna tycker att det här låter väldigt konstigt och behöver kontakta läraren. De går in på siten för att hitta telefonnumret till läraren.  
 
 ### 1.3  
-Sidan ska innehålla sidor med:
-Aktuellt - vad som händer på skolan just nu,
-Om Skolan - information om vad det är för skola,
-Personal - personalens kontaktuppgifter osv,
-Information om sjukanmälan
+Sidan ska innehålla sidor med:  
+Aktuellt - vad som händer på skolan just nu,  
+Om Skolan - information om vad det är för skola,  
+Personal - personalens kontaktuppgifter osv,  
+Information om sjukanmälan  
