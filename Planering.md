@@ -19,7 +19,7 @@ En elev kommer från skolan och berättar om de hemuppgifter hen har fått. För
 
 ### 1.3  
 Sidan ska innehålla sidor med:  
-Aktuellt - vad som händer på skolan just nu,  
-Om Skolan - information om vad det är för skola,  
-Personal - personalens kontaktuppgifter osv,  
+Aktuellt - vad som händer på skolan just nu, med flikar till 'Allmänt', 'Ledighet', 'Aktiviteter'  
+Om Skolan - information om vad det är för skola  
+Personal - personalens kontaktuppgifter osv  
 Information om sjukanmälan  
