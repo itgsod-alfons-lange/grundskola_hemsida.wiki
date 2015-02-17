@@ -1,4 +1,4 @@
-1.1
+1.1</br>
     Kunden för den här webbsidan är en grundskola.
 
 1.2
