@@ -13,9 +13,9 @@ Två föräldrar har ett barn som snart ska börja skolan, men vet inte vilken i
 **Scenario 2**  
 En pappa ska stanna hemma med sitt barn och behöver sjukanmäla barnet. Han vet inte vilket nummer han ska ringa, så han går in på siten för att leta fram numret.  
 **Scenario 3**  
-...  
-
-
+En elev kommer hem efter skolan och har ett minne av att det var något som hen skulle komma ihåg till morgondagen, men minns inte vad. Föräldrarna går in på siten och ser på aktuellt att de har studiedag då.  
+**Scenario 4**  
+En elev kommer från skolan och berättar om de hemuppgifter hen har fått. Föräldrarna tycker att det här låter väldigt konstigt och behöver kontakta läraren. De går in på siten för att hitta telefonnumret till läraren.  
 
 ### 1.3  
 Sidan ska innehålla sidor med:
