@@ -8,11 +8,11 @@ Hålla koll på om det är något speciellt som händer på skolan, som t.e.x sk
 Föräldrar med barn som ska börja skolan vill veta om den här verkar bra genom att läsa om skolan.  
 De som behöver kolla upp personalen ifall de behöver kontakta någon på skolan eller liknande.  
 Föräldrar som behöver sjukanmäla sitt barn.  
-# Scenario 1  
+### Scenario 1  
 Två föräldrar har ett barn som snart ska börja skolan, men vet inte vilken i området de ska välja. De går in på den här siten för att läsa på om vad det här är för skola och vad den kan erbjuda.  
-# Scenario 2  
+### Scenario 2  
 En pappa ska stanna hemma med sitt barn och behöver sjukanmäla barnet. Han vet inte vilket nummer han ska ringa, så han går in på siten för att leta fram numret.  
-# Scenario 3  
+### Scenario 3  
 ...  
 
 
