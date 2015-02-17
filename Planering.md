@@ -1,12 +1,25 @@
-1.1</br>
-    Kunden för den här webbsidan är en grundskola.
+1.1  
+Kunden för den här webbsidan är en grundskola.
 
-1.2
+1.2  
+De som kommer att besöka den här sidan är föräldrar till elever.  
+De kommer att besöka siten för att:  
+Hålla koll på om det är något speciellt som händer på skolan, som t.e.x skolresor, sjukdomar som går för tillfället, ny personal o.s.v.  
+Föräldrar med barn som ska börja skolan vill veta om den här verkar bra genom att läsa om skolan.  
+De som behöver kolla upp personalen ifall de behöver kontakta någon på skolan eller liknande.  
+Föräldrar som behöver sjukanmäla sitt barn.  
+# Scenario 1  
+Två föräldrar har ett barn som snart ska börja skolan, men vet inte vilken i området de ska välja. De går in på den här siten för att läsa på om vad det här är för skola och vad den kan erbjuda.  
+# Scenario 2  
+En pappa ska stanna hemma med sitt barn och behöver sjukanmäla barnet. Han vet inte vilket nummer han ska ringa, så han går in på siten för att leta fram numret.  
+# Scenario 3  
+...  
 
 
-1.3
-    Sidan ska innehålla sidor med:
-    Aktuellt - vad som händer på skolan just nu,
-    Om Skolan - information om vad det är för skola,
-    Personal - personalens kontaktuppgifter osv,
-    Information om sjukanmälan,
+
+1.3  
+Sidan ska innehålla sidor med:
+Aktuellt - vad som händer på skolan just nu,
+Om Skolan - information om vad det är för skola,
+Personal - personalens kontaktuppgifter osv,
+Information om sjukanmälan
