@@ -1,7 +1,7 @@
-### 1.1  
+### 1.1 Kundbeskrivning  
 Kunden för den här webbsidan är en grundskola.
 
-### 1.2  
+### 1.2 Målgrupp, Scenarios  
 De som kommer att besöka den här sidan är föräldrar till elever.  
 De kommer att besöka siten för att:  
 - Hålla koll på om det är något speciellt som händer på skolan, som t.e.x skolresor, sjukdomar som går för tillfället, ny personal o.s.v.  
@@ -18,7 +18,7 @@ En elev kommer hem efter skolan och har ett minne av att det var något som hen 
 **Scenario 4**  
 En elev kommer från skolan och berättar om de hemuppgifter hen har fått. Föräldrarna tycker att det här låter väldigt konstigt och behöver kontakta läraren. De går in på siten för att hitta telefonnumret till läraren.  
 
-### 1.3  
+### 1.3 Mockup  
 Sidan ska innehålla sidor med:  
 Aktuellt - vad som händer på skolan just nu, med flikar till 'Allmänt', 'Ledighet', 'Aktiviteter'  
 Om Skolan - information om vad det är för skola  
